@@ -17,19 +17,29 @@ export function LegalView({ mode, onNavigate }: LegalViewProps) {
     <section className="flex-1 bg-white py-[clamp(48px,8vw,112px)]">
       <div className="max-w-[1180px] mx-auto px-[clamp(18px,4vw,40px)]">
         <div className="max-w-[820px] grid gap-3.5 text-[17px] leading-[1.6] text-[#2A3850]">
-          <span className="inline-flex items-center gap-2.5 text-[13px] font-semibold tracking-[0.06em] uppercase text-[#5E6B7E]">
-            <span
-              aria-hidden="true"
-              className="w-[18px] h-[3px] bg-[#E8590C]"
-            />
-            {mode === 'privacy' ? 'Form A · Patient Notice' : 'Legal'}
-          </span>
+          {mode !== 'privacy' && (
+            <span className="inline-flex items-center gap-2.5 text-[13px] font-semibold tracking-[0.06em] uppercase text-[#5E6B7E]">
+              <span
+                aria-hidden="true"
+                className="w-[18px] h-[3px] bg-[#E8590C]"
+              />
+              Legal
+            </span>
+          )}
 
           {mode === 'privacy' && (
             <>
-              <h2 className="font-display font-extrabold text-[clamp(32px,4vw,48px)] text-[#13294B] mt-1">
+              <h2 className="font-display font-extrabold text-[clamp(32px,4vw,48px)] text-[#13294B]">
                 Notice of Privacy Practices
               </h2>
+
+              <p className="inline-flex items-center gap-2.5 text-[13px] font-semibold tracking-[0.06em] uppercase text-[#5E6B7E]">
+                <span
+                  aria-hidden="true"
+                  className="w-[18px] h-[3px] bg-[#E8590C] shrink-0"
+                />
+                Effective date: 1/4/2027
+              </p>
 
               <div className="bg-[#FAF2D1] border border-[#EADBA0] rounded-[6px] p-5 mt-1">
                 <p className="font-display font-extrabold text-[15px] tracking-[0.02em] uppercase text-[#13294B] leading-[1.5]">
@@ -38,10 +48,6 @@ export function LegalView({ mode, onNavigate }: LegalViewProps) {
                   INFORMATION. PLEASE REVIEW IT CAREFULLY.
                 </p>
               </div>
-
-              <p className="text-[14px] text-[#5E6B7E]">
-                Effective date: 1/4/2027
-              </p>
 
               <p>
                 Axocomp Neurology sees patients at 4323 Carothers Pkwy, Ste.
