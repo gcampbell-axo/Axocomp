@@ -11,7 +11,7 @@ export const VIEW_TITLES: Record<ViewId, string> = {
   careers: 'Careers · Axocomp',
   partner: 'Partner with us · Axocomp',
   'sample-report': 'Sample report · Axocomp',
-  privacy: 'Privacy policy · Axocomp',
+  privacy: 'Notice of Privacy Practices · Axocomp',
   terms: 'Terms of use · Axocomp',
   accessibility: 'Accessibility · Axocomp',
 };
@@ -32,14 +32,17 @@ export const DRAWER_EXTRA_NAV: NavItem[] = [
 export const FOOTER_NAV: NavItem[] = [
   { id: 'careers', label: 'Careers' },
   { id: 'partner', label: 'Partner with us' },
-  { id: 'privacy', label: 'Privacy' },
+  { id: 'privacy', label: 'Notice of Privacy Practices' },
   { id: 'terms', label: 'Terms' },
   { id: 'accessibility', label: 'Accessibility' },
 ];
 
 export const CLINIC_INFO = {
-  phone: '615-623-0750',
-  fax: '615-623-0752',
+  phone: '615.623.0750',
+  phoneHref: 'tel:6156230750',
+  fax: '615.623.0752',
+  tollFree: '844.AXOCOMP',
+  tollFreeHref: 'tel:8442962667',
   ombudsmanPhone: '800-332-2667',
   addressLine1: '5651 Frist Blvd, Suite 416-B',
   addressLine2: 'Hermitage, TN 37076',

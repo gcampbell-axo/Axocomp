@@ -111,10 +111,16 @@ export function ContactView({ prefill }: ContactViewProps) {
               Phone
             </span>
             <a
-              href="tel:6156230750"
+              href={CLINIC_INFO.phoneHref}
               className="font-display font-bold text-[20px] text-white hover:text-[#F1D97B] transition-colors tabular-nums"
             >
               {CLINIC_INFO.phone}
+            </a>
+            <a
+              href={CLINIC_INFO.tollFreeHref}
+              className="font-display font-bold text-[18px] text-[#F1D97B] hover:text-white transition-colors tracking-[0.01em]"
+            >
+              {CLINIC_INFO.tollFree}
             </a>
           </div>
 

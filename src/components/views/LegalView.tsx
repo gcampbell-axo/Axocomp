@@ -22,132 +22,201 @@ export function LegalView({ mode, onNavigate }: LegalViewProps) {
               aria-hidden="true"
               className="w-[18px] h-[3px] bg-[#E8590C]"
             />
-            Legal
+            {mode === 'privacy' ? 'Form A · Patient Notice' : 'Legal'}
           </span>
 
           {mode === 'privacy' && (
             <>
               <h2 className="font-display font-extrabold text-[clamp(32px,4vw,48px)] text-[#13294B] mt-1">
-                Privacy policy
+                Notice of Privacy Practices
               </h2>
+
+              <div className="bg-[#FAF2D1] border border-[#EADBA0] rounded-[6px] p-5 mt-1">
+                <p className="font-display font-extrabold text-[15px] tracking-[0.02em] uppercase text-[#13294B] leading-[1.5]">
+                  THIS NOTICE DESCRIBES HOW MEDICAL INFORMATION ABOUT YOU MAY BE
+                  USED AND DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS
+                  INFORMATION. PLEASE REVIEW IT CAREFULLY.
+                </p>
+              </div>
+
               <p className="text-[14px] text-[#5E6B7E]">
-                Last updated: November 16, 2026
+                Effective date: 1/4/2027
               </p>
+
               <p>
-                This privacy policy explains how Axocomp, PLLC (doing business
-                as Axocomp Neurology) and Axocomp Management Services, LLC
-                (collectively, &ldquo;Axocomp,&rdquo; &ldquo;we&rdquo; or
-                &ldquo;us&rdquo;) collect, use and protect information through
-                this website, axocomp.com. It applies only to this website.
-              </p>
-              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
-                Your health information
-              </h3>
-              <p>
-                Information about your medical care is protected by the Health
-                Insurance Portability and Accountability Act (HIPAA) and is
-                governed by our Notice of Privacy Practices, which you receive
-                as a patient and may request at any time. This website is not
-                intended for sending health information. Please don&rsquo;t
-                submit medical details through email or any form on this site
-                unless the form is identified as secure.
-              </p>
-              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
-                Information we collect
-              </h3>
-              <ul className="list-disc pl-5 grid gap-1.5">
-                <li>
-                  <b>Information you give us,</b> such as your name,
-                  organization, email address, phone number and message when you
-                  contact us, apply for a job or ask about partnering.
-                </li>
-                <li>
-                  <b>Information collected automatically,</b> such as your
-                  browser type, device, pages visited, the site that referred
-                  you and the date and time of your visit. We may collect this
-                  through cookies and similar technologies.
-                </li>
-              </ul>
-              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
-                How we use information
-              </h3>
-              <ul className="list-disc pl-5 grid gap-1.5">
-                <li>
-                  To respond to your questions, referrals, applications and
-                  partnership inquiries
-                </li>
-                <li>To operate, secure and improve this website</li>
-                <li>To understand how visitors use the site, in aggregate</li>
-                <li>To comply with law and protect our rights</li>
-              </ul>
-              <p>
-                We do not sell personal information, and we do not use
-                information from this website for third-party advertising.
-              </p>
-              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
-                How we share information
-              </h3>
-              <p>
-                We share information only with service providers who help us run
-                the website and our business (such as hosting, email and
-                analytics providers), who must protect it and use it only for
-                the services they provide to us; when required by law or legal
-                process; or in connection with a merger, acquisition or sale of
-                assets, in which case this policy continues to apply to the
-                information transferred.
-              </p>
-              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
-                Cookies
-              </h3>
-              <p>
-                Cookies are small files stored on your device. You can set your
-                browser to refuse cookies or to alert you when cookies are sent.
-                Some parts of the site may not work properly without them.
-              </p>
-              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
-                Data security
-              </h3>
-              <p>
-                We use reasonable administrative, technical and physical
-                safeguards to protect information. No method of transmission
-                over the internet is completely secure, so we cannot guarantee
-                absolute security.
-              </p>
-              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
-                Children
-              </h3>
-              <p>
-                This website is not directed to children under 13, and we do not
-                knowingly collect information from them through the site.
-              </p>
-              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
-                Links to other websites
-              </h3>
-              <p>
-                Our site may link to other websites, such as the Tennessee
-                Bureau of Workers&rsquo; Compensation. Their privacy practices
-                are their own, and we encourage you to review their policies.
-              </p>
-              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
-                Changes to this policy
-              </h3>
-              <p>
-                We may update this policy from time to time. The date at the top
-                shows when it last changed.
-              </p>
-              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
-                Contact us
-              </h3>
-              <p>
-                Questions about this policy can be sent through the{' '}
+                Axocomp Neurology sees patients at 4323 Carothers Pkwy, Ste.
+                609, Franklin, TN 37067 (Franklin) and 5651 Frist Blvd., Ste
+                416, Hermitage, TN 37076 (Hermitage). Questions about this
+                notice, or to discuss it, contact our Privacy Officer: Jamelle
+                Magee, phone:{' '}
                 <a
-                  href="#contact"
-                  onClick={goContact}
+                  href="tel:6156230750"
+                  className="font-semibold text-[#B5450A] hover:underline tabular-nums"
+                >
+                  615-623-0750
+                </a>
+                , email{' '}
+                <a
+                  href="mailto:jmagee@axocomp.com"
                   className="font-semibold text-[#B5450A] hover:underline"
                 >
-                  contact form
-                </a>{' '}
-                on this site or by mail to Axocomp, {CLINIC_INFO.fullAddress}.
+                  jmagee@axocomp.com
+                </a>
+                .
+              </p>
+
+              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
+                Your rights
+              </h3>
+              <p>
+                When it comes to your health information, you have the right to:
+              </p>
+              <ul className="list-disc pl-5 grid gap-2">
+                <li>
+                  <b>Get a copy of your medical records,</b> on paper or
+                  electronically, usually within 10 working days of your written
+                  request. Looking at your records in our office and getting
+                  them through our patient portal are free. Other copies cost a
+                  reasonable, cost-based fee, posted in our offices and on our
+                  website.
+                </li>
+                <li>
+                  <b>Have us send an electronic copy</b> of your records to a
+                  person or app you choose.
+                </li>
+                <li>
+                  <b>Ask us to correct</b> information you think is wrong or
+                  incomplete. We may say no, but we will tell you why in writing
+                  within 60 days.
+                </li>
+                <li>
+                  <b>Ask us to contact you privately,</b> for example at a
+                  different phone number or address. We will say yes to
+                  reasonable requests.
+                </li>
+                <li>
+                  <b>Ask us to limit what we use or share.</b> We do not have to
+                  agree, and we cannot limit what workers&rsquo; compensation
+                  law requires or allows us to share. If you pay for a service
+                  in full yourself, we will not share it with your health plan
+                  if you ask.
+                </li>
+                <li>
+                  <b>Get a list of those we shared your information with</b> for
+                  up to six years, other than for treatment, payment, our
+                  operations and a few other reasons. One list a year is free.
+                </li>
+                <li>
+                  <b>Get a paper copy of this notice</b> at any time, and talk
+                  with our contact person about it.
+                </li>
+                <li>
+                  <b>Choose someone to act for you,</b> such as a legal guardian
+                  or someone with your healthcare power of attorney.
+                </li>
+                <li>
+                  <b>File a complaint</b> with our Privacy Officer or with the
+                  U.S. Department of Health and Human Services Office for Civil
+                  Rights at{' '}
+                  <a
+                    href="https://www.hhs.gov/ocr/complaints"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-[#B5450A] hover:underline"
+                  >
+                    www.hhs.gov/ocr/complaints
+                  </a>{' '}
+                  or{' '}
+                  <a
+                    href="tel:18003681019"
+                    className="font-semibold text-[#B5450A] hover:underline tabular-nums"
+                  >
+                    1-800-368-1019
+                  </a>
+                  . We will not retaliate against you for filing a complaint.
+                </li>
+              </ul>
+
+              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
+                How we use and share your information
+              </h3>
+              <ul className="list-disc pl-5 grid gap-2">
+                <li>
+                  <b>Treatment.</b> With other doctors and providers caring for
+                  you, including our EEG testing partner and any other clinical
+                  vendors or Authorized Treating Physicians/Providers (ATP).
+                </li>
+                <li>
+                  <b>Payment.</b> To bill and get paid by workers&rsquo;
+                  compensation carriers, health plans, auto or liability
+                  insurers, or you.
+                </li>
+                <li>
+                  <b>Running our practice.</b> Through our management company
+                  and vendors who sign agreements to protect your information.
+                </li>
+                <li>
+                  <b>Workers&rsquo; compensation.</b> If we treat you for a work
+                  injury, we may share your information with your employer, its
+                  insurer or claims administrator, nurse case managers and the
+                  Tennessee Bureau of Workers&rsquo; Compensation, as Tennessee
+                  law allows, without your written permission.
+                </li>
+                <li>
+                  <b>Care coordination.</b> With social service agencies and
+                  community organizations that help with your care.
+                </li>
+                <li>
+                  <b>People involved in your care.</b> With family or friends,
+                  as authorized by you.
+                </li>
+                <li>
+                  <b>Other uses the law allows or requires.</b> Public health
+                  and safety, health oversight, reports of abuse or neglect,
+                  lawsuits and court orders, law enforcement, coroners, organ
+                  donation, research under strict rules, military and veterans,
+                  national security, and serious threats to health or safety.
+                </li>
+              </ul>
+
+              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
+                Personal injury cases
+              </h3>
+              <p>
+                We will not send your records to a lawyer or insurer in a
+                personal injury case without your written authorization, a court
+                order, or a subpoena that meets federal rules.
+              </p>
+
+              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
+                Uses that need your written permission
+              </h3>
+              <p>
+                Marketing, selling your information, most sharing of
+                psychotherapy notes, and any use not described in this notice.
+                You may take back your permission in writing at any time, except
+                for what we have already done.
+              </p>
+
+              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
+                Substance use disorder records
+              </h3>
+              <p>
+                If we receive records about you from a federally assisted
+                substance use disorder program, we will not use or share them in
+                any civil, criminal, administrative or legislative case against
+                you without your written consent or a court order.
+              </p>
+
+              <h3 className="font-display font-extrabold text-[21px] text-[#13294B] mt-[18px]">
+                Our duties
+              </h3>
+              <p>
+                The law requires us to keep your health information private,
+                give you this notice, follow it, and tell you promptly if a
+                breach puts your information at risk. We may change this notice.
+                A new notice will apply to all information we have about you and
+                will be posted in our offices and on our website.
               </p>
             </>
           )}
@@ -334,10 +403,17 @@ export function LegalView({ mode, onNavigate }: LegalViewProps) {
                 </a>{' '}
                 or call{' '}
                 <a
-                  href="tel:6156230750"
+                  href={CLINIC_INFO.phoneHref}
                   className="font-semibold text-[#B5450A] hover:underline tabular-nums"
                 >
                   {CLINIC_INFO.phone}
+                </a>{' '}
+                or{' '}
+                <a
+                  href={CLINIC_INFO.tollFreeHref}
+                  className="font-semibold text-[#B5450A] hover:underline"
+                >
+                  {CLINIC_INFO.tollFree}
                 </a>
                 . Tell us the page and the problem, and we will work to provide
                 the information you need.

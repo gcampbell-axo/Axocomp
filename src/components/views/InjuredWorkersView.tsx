@@ -139,12 +139,19 @@ export function InjuredWorkersView({ onNavigate }: InjuredWorkersViewProps) {
             <p className="text-[14px] text-[#C9D2DF]">
               Questions about your Axocomp appointment or tests? Call us at{' '}
               <a
-                href="tel:6156230750"
+                href={CLINIC_INFO.phoneHref}
                 className="font-semibold text-white hover:text-[#F1D97B] underline underline-offset-2 tabular-nums"
               >
                 {CLINIC_INFO.phone}
               </a>{' '}
               or{' '}
+              <a
+                href={CLINIC_INFO.tollFreeHref}
+                className="font-semibold text-white hover:text-[#F1D97B] underline underline-offset-2"
+              >
+                {CLINIC_INFO.tollFree}
+              </a>
+              , or{' '}
               <button
                 type="button"
                 onClick={() => onNavigate('contact')}
